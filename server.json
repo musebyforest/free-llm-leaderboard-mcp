@@ -11,11 +11,14 @@
   "websiteUrl": "https://musebyforest.github.io/free-llm-leaderboard/",
   "packages": [
     {
-      "registryType": "pypi",
-      "identifier": "free-llm-leaderboard-mcp",
+      "registryType": "mcpb",
+      "registryBaseUrl": "https://github.com",
+      "identifier": "https://github.com/musebyforest/free-llm-leaderboard-mcp/releases/download/v0.1.0/free-llm-leaderboard-mcp-0.1.0.mcpb",
       "version": "0.1.0",
-      "transport": { "type": "stdio" },
-      "runtimeHint": "uvx"
+      "fileSha256": "8f4e7aa2a62bf3195f60920369b8c1f514490cf74343609cacad4a76dee16724",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
