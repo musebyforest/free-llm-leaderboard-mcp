@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "free-llm-leaderboard-mcp"
+version = "0.1.0"
+description = "MCP server for the measured free-LLM-API leaderboard (free tiers, limits, latency)"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "musebyforest" }]
+keywords = ["mcp", "model-context-protocol", "llm", "free-tier", "leaderboard", "fastmcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+]
+requires-python = ">=3.10"
+dependencies = ["fastmcp"]
+
+[project.urls]
+Homepage = "https://github.com/musebyforest/free-llm-leaderboard-mcp"
+Repository = "https://github.com/musebyforest/free-llm-leaderboard-mcp"
+
+[project.scripts]
+free-llm-leaderboard-mcp = "free_llm_leaderboard_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/free_llm_leaderboard_mcp"]

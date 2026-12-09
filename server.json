@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.musebyforest/free-llm-leaderboard-mcp",
+  "title": "Free LLM API Leaderboard",
+  "description": "Measured leaderboard of free LLM APIs: free tiers, rate limits, tool calling, verified status.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/musebyforest/free-llm-leaderboard-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://musebyforest.github.io/free-llm-leaderboard/",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "free-llm-leaderboard-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "runtimeHint": "uvx"
+    }
+  ]
+}
